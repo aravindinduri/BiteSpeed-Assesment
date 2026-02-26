@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "Identity Reconciliation service for Bitespeed — linking customer contacts across purchases",
   "main": "dist/index.js",
+  "prisma": {
+    "schema": "prisma/schema.prisma"
+  },
   "scripts": {
     "build": "tsc",
     "start": "node dist/index.js",
